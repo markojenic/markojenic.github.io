@@ -1,10 +1,10 @@
 header {
     text-align: center;
-    margin-top: 25px; /* Moves the header down */
+    margin-top: 50px; /* Moves the header down */
 }
 
 header h1 {
-    font-size: 14px;
+    font-size: 20px;
     font-weight: bold;
     text-transform: uppercase;
 }
@@ -25,14 +25,15 @@ h2 {
 }
 
 .container {
-    max-width: 1200px; /* Limits content width */
+    max-width: 800px; /* Limits content width */
     margin: auto; /* Centers the container */
     padding: 0px; /* Optional padding for better spacing */
     padding-bottom: 100px;
 }
 nav {
-    font-family: Arial, sans-serif;
-    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    text-align: center;
     text-transform: uppercase;
     position: relative;
     top: 50px;
@@ -55,8 +56,8 @@ nav a {
 }
 
 body {
-    background-color: black;
-    font-family: Arial, sans-serif;
+    background-color: #0D132D;
+    font-family: Arial, Helvetica, sans-serif;
     font-size: 12px;
     color: white; /* Ensures text is visible on the black background */
 }

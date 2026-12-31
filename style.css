@@ -4,21 +4,45 @@ header {
 }
 
 header h1 {
-    font-size: 20px;
-    font-weight: bold;
+    font-size: 18px;
+    font-weight: normal;
     text-transform: uppercase;
+    text-shadow: 0 0 10px rgba(0, 255, 65, 0.85);
+    body,
+h1,
+h2,
+p,
+li,
+a,
+footer {
+    color: #00ff41;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: normal;
+    text-shadow:
+        0 0 2px rgba(0, 255, 65, 1),
+        0 0 8px rgba(0, 255, 65, 0.9),
+        0 0 18px rgba(0, 255, 65, 0.75);
 }
 
-header a {
-    text-decoration: none; /* Removes underline */
-    color: white; /* Matches header text color */
-    font-size: inherit; /* Keeps the header font size */
+a,
+a:visited,
+a:hover,
+a:active {
+    color: #00ff41;
+    text-decoration: none;
+    text-shadow:
+        0 0 2px rgba(0, 255, 65, 1),
+        0 0 8px rgba(0, 255, 65, 0.9),
+        0 0 18px rgba(0, 255, 65, 0.75);
 }
+
+}
+
 
 h2 {
-    font-family: Arial, sans-serif;
+    font-family: courier new, monospace;
     font-size: 12px;
-    font-weight: bold;
+    font-weight: normal;
     text-transform: uppercase;
     text-align: center;
     margin-top: 70px; /* Adds space above the h2 element */
@@ -31,7 +55,7 @@ h2 {
     padding-bottom: 100px;
 }
 nav {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: courier new, monospace;
     font-size: 14px;
     text-align: center;
     text-transform: uppercase;
@@ -52,14 +76,20 @@ nav li {
 
 nav a {
     text-decoration: none; /* Removes underline */
-    color: white; /* Makes text match body color */
+    color: #00ff41; /* Makes text match body color */
+    text-shadow:
+        0 0 2px rgba(0, 255, 65, 1),
+        0 0 8px rgba(0, 255, 65, 0.9),
+        0 0 18px rgba(0, 255, 65, 0.75);
+
+    
 }
 
 body {
-    background-color: #0D132D;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 12px;
-    color: white; /* Ensures text is visible on the black background */
+    background-color: #000000;
+    font-family: courier new, monospace;
+    font-size: 14px;
+    color: #00ff41; /* Ensures text is visible on the black background */
 }
 
 footer {
@@ -69,12 +99,12 @@ footer {
     width: 100%; /* Keeps the footer at the bottom of the page */
     text-align: center; /* Centers text inside the footer */
     padding: 10px; /* Adds space inside the footer */
-    color: white; /* Ensures readability */
+    color: #00ff41; /* Ensures readability */
     font-size: 8px;
 }
 
 p, li { /* Apply styles to all text elements */
-    font-weight: bold;
+    font-weight: normal;
     text-transform: uppercase;
     margin-bottom: 0px;
 }

@@ -11,12 +11,12 @@ header h1 {
 
 header a {
     text-decoration: none; /* Removes underline */
-    color: white; /* Matches header text color */
+    color: black; /* Matches header text color */
     font-size: inherit; /* Keeps the header font size */
 }
 
 h2 {
-    font-family: Arial, sans-serif;
+    font-family: times new roman, serif;
     font-size: 12px;
     font-weight: bold;
     text-transform: uppercase;
@@ -30,7 +30,7 @@ h2 {
     padding: 0px; /* Optional padding for better spacing */
 }
 nav {
-    font-family: Arial, sans-serif;
+    font-family: times new roman, serif;
     font-size: 12px;
     text-transform: uppercase;
     position: relative;
@@ -59,10 +59,10 @@ nav a {
 }
 
 body {
-    background-color: black;
-    font-family: Arial, sans-serif;
+    background-color: white;
+    font-family: times new roman, serif;
     font-size: 12px;
-    color: white; /* Ensures text is visible on the black background */
+    color: black; /* Ensures text is visible on the white background */
 }
 
 footer {
@@ -72,7 +72,7 @@ footer {
     width: 100%; /* Keeps the footer at the bottom of the page */
     text-align: center; /* Centers text inside the footer */
     padding: 10px; /* Adds space inside the footer */
-    color: white; /* Ensures readability */
+    color: black; /* Ensures readability */
     font-size: 8px;
 }
 
